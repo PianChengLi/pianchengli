@@ -1,20 +1,6 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+<a href="https://pianchengli.github.io/social"><img src="https://pianchengli.github.io/og-2.jpg" width="100%" alt="李駢成 NKUST CCE"></a>
 
-# Run and deploy your AI Studio app
+### PianCheng Li
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/905e3767-a068-4891-9555-7b5e4f215b9b
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+國立高雄科技大學 電腦與通訊工程系 碩士班研究生
+<br>Graduate student, Computer and Communication Engineering, NKUST
